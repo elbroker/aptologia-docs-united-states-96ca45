@@ -1,0 +1,14 @@
+# 94 Houses for Rent in ZIP 27587 (Wake Forest area) (from $1,350)
+
+> Houses for Rent in ZIP 27587 (Wake Forest area): 94 listings, from $1,350. Median $2,200/mo. Prices in USD per month. Figures from active listings, without…
+
+## Key figures
+
+1. How many houses for rent in ZIP 27587 (Wake Forest area) are there? 94 active listings as of December 18, 2026, without duplicates.
+2. How many 1, 2 and 3 bedroom houses are for rent in ZIP 27587 (Wake Forest area)? 3 bedrooms: 50 (median $2,025); 4+ bedrooms: 36 (median $2,445).
+3. How much do you need to earn to rent a house in ZIP 27587 (Wake Forest area)? About $88,000 a year before taxes, so the median rent of $2,200 takes 30% of your income.
+4. What is the median rent of houses for rent in ZIP 27587 (Wake Forest area)? There are 94 houses for rent in ZIP 27587 (Wake Forest area) today. The median rent is $2,200 per month; 8 in 10 are between $1,697 and $2,935. Per sq ft: $1.06.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/wake-forest-nc/27587/houses](https://www.aptologia.com/us/rent/wake-forest-nc/27587/houses)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
